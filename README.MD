@@ -1,1 +1,1 @@
-**   Brew & Bean - Coffee Website **
+   Brew & Bean - Coffee Website 
